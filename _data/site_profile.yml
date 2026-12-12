@@ -16,6 +16,18 @@ profile:
   doctoral_status: Written examiner reports received; oral examination scheduled for late August 2026; degree completion anticipated in 2026.
 
 featured_publications:
+  - title: Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions
+    authors: Liu, X., Meng, L., Han, J., & Popkowski Leszczyc, P. T. L.
+    journal: European Journal of Marketing
+    citation: Advance online publication (2026)
+    ranking: ABS 3; ABDC A*
+    doi: https://doi.org/10.1108/EJM-03-2026-0215
+  - title: "Single versus Multiple Volunteer Depictions: The Role of Anticipated Collective Effervescence in Volunteer Recruitment"
+    authors: Chen, D., Liu, X., Nguyen, M., Song, X., & Yu, X.
+    journal: European Journal of Marketing
+    citation: Advance online publication (2026)
+    ranking: ABS 3; ABDC A*
+    doi: https://doi.org/10.1108/EJM-09-2025-0742
   - title: "When AI disclosure makes charities seem less communal: The downside of disclosing AI-generated suggested donation amounts"
     authors: Liu, X., Song, X., & Nguyen, M.
     journal: Journal of Retailing and Consumer Services
@@ -53,17 +65,6 @@ pipeline:
     venue: Journal of the Academy of Marketing Science
     ranking: ABS 4*; ABDC A*
     note: Corresponding author.
-  - title: Temporal Overlap, Valuation Uncertainty, and Price Formation in Digital Auctions
-    authors: Liu, X., Meng, L., Han, J., & Popkowski Leszczyc, P. T. L.
-    status: revise and resubmit (2nd round)
-    venue: European Journal of Marketing
-    ranking: ABS 3; ABDC A*
-  - title: "From Solo to Collective: How Group Visual Cues Activate Anticipated Effervescence in Volunteer Recruitment"
-    authors: Chen, D., Liu, X., Nguyen, M., Song, X., & Yu, X.
-    status: minor revision (3rd round)
-    venue: European Journal of Marketing
-    ranking: ABS 3; ABDC A*
-    note: Equal contribution.
   - title: Do Synthetic Consumers Browse? Journey Compression in Generative-AI Representations of the Online Shopping Journey
     authors: Liu, X.
     status: under review (1st round)

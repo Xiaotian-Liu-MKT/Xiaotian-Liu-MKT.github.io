@@ -1,12 +1,13 @@
 ---
-title: "From Solo to Collective: How Group Visual Cues Activate Anticipated Effervescence in Volunteer Recruitment"
+title: "Single versus Multiple Volunteer Depictions: The Role of Anticipated Collective Effervescence in Volunteer Recruitment"
 collection: publications
-category: under_review
+category: journal
 permalink: /publication/2025-group-visual-cues-volunteer
-excerpt: "Major revision (1st round) at European Journal of Marketing. Social media advertising; includes Facebook field experiment."
-date: 2025-01-01
+excerpt: "European Journal of Marketing (2026), advance online publication. Social media advertising; includes Facebook field experiment."
+date: 2026-12-10
 venue: "European Journal of Marketing"
-citation: "Liu, X., D. Chen, X. Song, & X. Yu. \"From Solo to Collective: How Group Visual Cues Activate Anticipated Effervescence in Volunteer Recruitment.\""
+paperurl: "https://doi.org/10.1108/EJM-09-2025-0742"
+citation: "Chen, D., X. Liu, M. Nguyen, X. Song, & X. Yu (2026). \"Single versus Multiple Volunteer Depictions: The Role of Anticipated Collective Effervescence in Volunteer Recruitment.\" <i>European Journal of Marketing</i>, advance online publication. Authors listed alphabetically; all authors contributed equally."
 ---
 
 ### Abstract
@@ -17,8 +18,10 @@ This research explores how group visual cues in volunteer recruitment materials 
 2.  **Psychological Mechanism**: The effect is mediated by anticipated effervescence; potential volunteers are drawn to the promise of shared emotional energy.
 3.  **Contextual Boundary**: The group effect is most prominent for events that are inherently social or community-focused.
 
-### Status
-Major Revision (1st Round) at *European Journal of Marketing*.
+### Journal Information
+*   **Journal**: *European Journal of Marketing*
+*   **Ranking**: ABS 3; ABDC A*
+*   **DOI**: [10.1108/EJM-09-2025-0742](https://doi.org/10.1108/EJM-09-2025-0742)
 
 ### Presented at
 *   **ANZMAC 2025 Doctoral Colloquium**: [From Solo to Collective](/talks/2025-anzmac-doctoral-volunteer) (Sydney, Australia)
