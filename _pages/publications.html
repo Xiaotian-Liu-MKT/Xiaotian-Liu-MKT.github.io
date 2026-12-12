@@ -9,117 +9,124 @@ classes: wide profile-page
 {% assign site_profile = site.data.site_profile %}
 {% include site-profile-styles.html %}
 
-<div class="profile-shell">
-  <header class="profile-cv-header">
-    <p class="profile-eyebrow">Research record</p>
-    <h1>Publications &amp; pipeline</h1>
-    <p class="profile-lead">Journal articles, book chapters, manuscripts in revision and under review, working papers, and conference presentations. The same record is in the <a href="{{ site.baseurl }}/files/Xiaotian_Liu_CV.pdf">academic CV</a> and on <a href="{{ site_profile.profile.scholar }}">Google Scholar</a>.</p>
+<div class="xl">
+  <header class="xl-head">
+    <p class="xl-label">Research record</p>
+    <h1>Publications <em>&amp;</em> pipeline</h1>
+    <p class="xl-head__lead">The same record is in the <a href="{{ site.baseurl }}/files/Xiaotian_Liu_CV.pdf">academic CV</a> and on <a href="{{ site_profile.profile.scholar }}">Google Scholar</a>.</p>
   </header>
+  <nav class="xl-jump" aria-label="On this page">
+    <a href="#articles">Journal articles<b>{{ site_profile.featured_publications | size }}</b></a>
+    <a href="#revision">Revise and resubmit<b>{{ site_profile.revise_resubmit | size }}</b></a>
+    <a href="#review">Under review<b>{{ site_profile.under_review | size }}</b></a>
+    <a href="#chapters">Book chapters<b>{{ site_profile.book_chapters | size }}</b></a>
+    <a href="#working">Working papers<b>{{ site_profile.working_papers | size }}</b></a>
+    <a href="#conferences">Conferences<b>{{ site_profile.conferences | size }}</b></a>
+  </nav>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Published</p>
-      <h2>Peer-reviewed journal articles</h2>
-    </div>
-    <div class="profile-grid">
-      {% for publication in site_profile.featured_publications %}
-      <article class="profile-card">
-        <p class="profile-publication-venue"><em>{{ publication.journal }}</em>{% if publication.citation %}<span>{{ publication.citation }}</span>{% endif %}</p>
-        <h3>{% if publication.doi %}<a href="{{ publication.doi }}">{{ publication.title }}</a>{% else %}{{ publication.title }}{% endif %}</h3>
-        <p>{{ publication.authors }}</p>
-        {% if publication.note %}<p>{{ publication.note }}</p>{% endif %}
-        {% if publication.ranking %}<span class="profile-publication-rank">{{ publication.ranking }}</span>{% endif %}
-      </article>
-      {% endfor %}
-    </div>
-  </section>
-
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Accepted</p>
-      <h2>Book chapters</h2>
-    </div>
-    <ul class="profile-pipeline">
-      {% for chapter in site_profile.book_chapters %}
-      <li>
-        <h3>{{ chapter.title }}</h3>
-        <p>{{ chapter.authors }}</p>
-        <p class="profile-pipeline-venue">In {{ chapter.editors }}, <em>{{ chapter.book }}</em>. {{ chapter.publisher }}.</p>
-        <span class="profile-status">{{ chapter.status }}</span>
+  <section class="xl-sec" id="articles">
+    <div class="xl-sec__title"><h2>Peer-reviewed journal articles</h2><span class="xl-count">{{ site_profile.featured_publications | size }}</span></div>
+    <ol class="xl-rows xl-rows--numbered">
+      {% for item in site_profile.featured_publications %}
+      <li class="xl-row">
+        <span class="xl-row__when"></span>
+        <div class="xl-row__main">
+          <h3>{% if item.doi %}<a href="{{ item.doi }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
+          <p class="xl-row__by">{{ item.authors }}{% if item.note %} — {{ item.note }}{% endif %}</p>
+        </div>
+        <div class="xl-row__where"><em>{{ item.journal }}</em><span class="xl-venue">{{ item.citation }}{% if item.ranking %} · <b>{{ item.ranking }}</b>{% endif %}</span></div>
       </li>
       {% endfor %}
-    </ul>
+    </ol>
   </section>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">In revision</p>
-      <h2>Revise and resubmit</h2>
-    </div>
-    <ul class="profile-pipeline">
-      {% for paper in site_profile.revise_resubmit %}
-      <li>
-        <h3>{{ paper.title }}</h3>
-        <p>{{ paper.authors }}</p>
-        <p class="profile-pipeline-venue"><em>{{ paper.venue }}</em></p>
-        <span class="profile-status">{{ paper.status }}</span>
-        {% if paper.ranking %}<span class="profile-publication-rank">{{ paper.ranking }}</span>{% endif %}
-        {% if paper.note %}<p>{{ paper.note }}</p>{% endif %}
+  <section class="xl-sec" id="revision">
+    <div class="xl-sec__title"><h2>Revise and resubmit</h2><span class="xl-count">{{ site_profile.revise_resubmit | size }}</span></div>
+    <ol class="xl-rows xl-rows--numbered">
+      {% for item in site_profile.revise_resubmit %}
+      <li class="xl-row">
+        <span class="xl-row__when"></span>
+        <div class="xl-row__main">
+          <h3>{{ item.title }}</h3>
+          <p class="xl-row__by">{{ item.authors }}{% if item.note %} — {{ item.note }}{% endif %}</p>
+        </div>
+        <div class="xl-row__where"><em>{{ item.venue }}</em><span class="xl-venue"><span class="xl-status">{{ item.status }}</span>{% if item.ranking %} · <b>{{ item.ranking }}</b>{% endif %}</span></div>
       </li>
       {% endfor %}
-    </ul>
+    </ol>
   </section>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Submitted</p>
-      <h2>Manuscripts under review</h2>
-    </div>
-    <ul class="profile-pipeline">
-      {% for paper in site_profile.under_review %}
-      <li>
-        <h3>{{ paper.title }}</h3>
-        <p>{{ paper.authors }}</p>
-        <p class="profile-pipeline-venue"><em>{{ paper.venue }}</em></p>
-        <span class="profile-status">{{ paper.status }}</span>
-        {% if paper.ranking %}<span class="profile-publication-rank">{{ paper.ranking }}</span>{% endif %}
-        {% if paper.note %}<p>{{ paper.note }}</p>{% endif %}
+  <section class="xl-sec" id="review">
+    <div class="xl-sec__title"><h2>Manuscripts under review</h2><span class="xl-count">{{ site_profile.under_review | size }}</span></div>
+    <ol class="xl-rows xl-rows--numbered">
+      {% for item in site_profile.under_review %}
+      <li class="xl-row">
+        <span class="xl-row__when"></span>
+        <div class="xl-row__main">
+          <h3>{{ item.title }}</h3>
+          <p class="xl-row__by">{{ item.authors }}{% if item.note %} — {{ item.note }}{% endif %}</p>
+        </div>
+        <div class="xl-row__where"><em>{{ item.venue }}</em><span class="xl-venue"><span class="xl-status">{{ item.status }}</span>{% if item.ranking %} · <b>{{ item.ranking }}</b>{% endif %}</span></div>
       </li>
       {% endfor %}
-    </ul>
+    </ol>
   </section>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">In preparation</p>
-      <h2>Selected working papers</h2>
-    </div>
-    <ul class="profile-pipeline">
-      {% for paper in site_profile.working_papers %}
-      <li>
-        <h3>{{ paper.title }}</h3>
-        <p>{{ paper.authors }}</p>
-        <p class="profile-pipeline-venue"><em>{{ paper.venue }}</em></p>
-        <span class="profile-status">{{ paper.status }}</span>
-        {% if paper.ranking %}<span class="profile-publication-rank">{{ paper.ranking }}</span>{% endif %}
+  <details class="xl-sec" id="chapters">
+    <summary><h2>Book chapters</h2><span class="xl-count">{{ site_profile.book_chapters | size }}</span><span class="xl-toggle"></span></summary>
+    <ol class="xl-rows xl-rows--numbered">
+      {% for item in site_profile.book_chapters %}
+      <li class="xl-row">
+        <span class="xl-row__when"></span>
+        <div class="xl-row__main">
+          <h3>{{ item.title }}</h3>
+          <p class="xl-row__by">{{ item.authors }}</p>
+        </div>
+        <div class="xl-row__where"><em>{{ item.book }}</em><span class="xl-venue">{{ item.editors }} · {{ item.publisher }} · <span class="xl-status">{{ item.status }}</span></span></div>
       </li>
       {% endfor %}
-    </ul>
-  </section>
+    </ol>
+  </details>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Presented</p>
-      <h2>Conferences</h2>
-    </div>
-    <ul class="profile-detail-list">
-      {% for talk in site_profile.conferences %}
-      <li>
-        <h3>{{ talk.title }}</h3>
-        <p class="profile-item-meta">{{ talk.year }}</p>
-        <p class="profile-item-summary">{{ talk.authors }} {{ talk.event }}.</p>
+  <details class="xl-sec" id="working">
+    <summary><h2>Selected working papers</h2><span class="xl-count">{{ site_profile.working_papers | size }}</span><span class="xl-toggle"></span></summary>
+    <ol class="xl-rows xl-rows--numbered">
+      {% for item in site_profile.working_papers %}
+      <li class="xl-row">
+        <span class="xl-row__when"></span>
+        <div class="xl-row__main">
+          <h3>{{ item.title }}</h3>
+          <p class="xl-row__by">{{ item.authors }}{% if item.note %} — {{ item.note }}{% endif %}</p>
+        </div>
+        <div class="xl-row__where"><em>{{ item.venue }}</em><span class="xl-venue"><span class="xl-status">{{ item.status }}</span>{% if item.ranking %} · <b>{{ item.ranking }}</b>{% endif %}</span></div>
       </li>
       {% endfor %}
-    </ul>
-  </section>
+    </ol>
+  </details>
+
+  <details class="xl-sec" id="conferences">
+    <summary><h2>Conference presentations</h2><span class="xl-count">{{ site_profile.conferences | size }}</span><span class="xl-toggle"></span></summary>
+    <ol class="xl-rows">
+      {% for item in site_profile.conferences %}
+      <li class="xl-row">
+        <span class="xl-row__when">{{ item.year }}</span>
+        <div class="xl-row__main">
+          <h3>{{ item.title }}</h3>
+          <p class="xl-row__by">{{ item.authors }}</p>
+        </div>
+        <div class="xl-row__where">{{ item.event }}</div>
+      </li>
+      {% endfor %}
+    </ol>
+  </details>
 </div>
+<script>
+  (function () {
+    function openTarget() {
+      var el = location.hash && document.querySelector(location.hash);
+      if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+    }
+    window.addEventListener('hashchange', openTarget);
+    openTarget();
+  })();
+</script>

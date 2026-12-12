@@ -1,11 +1,12 @@
 {% assign site_profile = site.data.site_profile %}
 
-<div class="profile-shell">
-  <header class="profile-cv-header">
-    <p class="profile-eyebrow">Academic curriculum vitae</p>
-    <h1>{{ site_profile.profile.name }}</h1>
-    <p class="profile-role">{{ site_profile.profile.role }} · {{ site_profile.profile.location }}</p>
-    <ul class="profile-links">
+<div class="xl">
+  <header class="xl-head">
+    <p class="xl-label">Academic curriculum vitae</p>
+    <h1>Curriculum <em>vitae</em></h1>
+    <p class="xl-head__lead">{{ site_profile.profile.role }}, {{ site_profile.profile.location }}. The PDF holds the complete record, including referees; the <a href="{{ site.baseurl }}/publications/">publications page</a> lists the research record.</p>
+    <ul class="xl-links">
+      <li><a class="xl-cta" href="{{ site.baseurl }}/files/Xiaotian_Liu_CV.pdf">Download CV (PDF)</a></li>
       <li><a href="mailto:{{ site_profile.profile.email }}">Email</a></li>
       <li><a href="{{ site_profile.profile.scholar }}">Google Scholar</a></li>
       <li><a href="{{ site_profile.profile.orcid }}">ORCID</a></li>
@@ -14,81 +15,48 @@
     </ul>
   </header>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Summary</p>
-      <h2>Research &amp; teaching</h2>
-    </div>
-    <p class="profile-lead">{{ site_profile.profile.research_statement }}</p>
-    <p class="profile-meta"><strong>Doctoral status:</strong> {{ site_profile.profile.doctoral_status }}</p>
-  </section>
-
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Education</p>
-      <h2>Qualifications</h2>
-    </div>
-    <ul class="profile-detail-list">
+  <section class="xl-sec">
+    <div class="xl-sec__title"><h2>Education</h2></div>
+    <ol class="xl-rows xl-rows--two">
       {% for item in site_profile.cv_summary.education %}
-      <li>
-        <h3>{{ item.degree }}</h3>
-        <p class="profile-item-meta">{{ item.institution }} · {{ item.period }}</p>
-        <p class="profile-item-summary">{{ item.detail }}</p>
+      <li class="xl-row">
+        <span class="xl-row__when">{{ item.period }}</span>
+        <div class="xl-row__main"><h3>{{ item.degree }} · {{ item.institution }}</h3><p class="xl-row__by">{{ item.detail }}</p></div>
       </li>
       {% endfor %}
-    </ul>
+    </ol>
   </section>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Funding</p>
-      <h2>Grants, scholarships &amp; awards</h2>
-    </div>
-    <ul class="profile-detail-list">
+  <section class="xl-sec">
+    <div class="xl-sec__title"><h2>Grants, scholarships &amp; awards</h2></div>
+    <ol class="xl-rows xl-rows--two">
       {% for item in site_profile.cv_summary.funding %}
-      <li>
-        <h3>{{ item.title }}</h3>
-        <p class="profile-item-meta">{{ item.period }}</p>
-        <p class="profile-item-summary">{{ item.detail }}</p>
+      <li class="xl-row">
+        <span class="xl-row__when">{{ item.period }}</span>
+        <div class="xl-row__main"><h3>{{ item.title }}</h3><p class="xl-row__by">{{ item.detail }}</p></div>
       </li>
       {% endfor %}
-    </ul>
+    </ol>
   </section>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Training</p>
-      <h2>Selected research training</h2>
-    </div>
-    <ul class="profile-detail-list">
+  <section class="xl-sec">
+    <div class="xl-sec__title"><h2>Selected research training</h2></div>
+    <ol class="xl-rows xl-rows--two">
       {% for item in site_profile.cv_summary.training %}
-      <li>
-        <h3>{{ item.title }}</h3>
-        <p class="profile-item-meta">{{ item.period }}</p>
-        <p class="profile-item-summary">{{ item.detail }}</p>
+      <li class="xl-row">
+        <span class="xl-row__when">{{ item.period }}</span>
+        <div class="xl-row__main"><h3>{{ item.title }}</h3><p class="xl-row__by">{{ item.detail }}</p></div>
       </li>
       {% endfor %}
-    </ul>
+    </ol>
   </section>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Capabilities</p>
-      <h2>Digital &amp; research software</h2>
-    </div>
-    <div class="profile-capabilities">
+  <section class="xl-sec">
+    <div class="xl-sec__title"><h2>Digital &amp; research software</h2></div>
+    <div class="xl-caps">
       {% for item in site_profile.cv_summary.capabilities %}
-      <p><strong>{{ item.label }}</strong>{{ item.value }}</p>
+      <p><b>{{ item.label }}</b>{{ item.value }}</p>
       {% endfor %}
     </div>
-  </section>
-
-  <section class="profile-section profile-callout">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Download</p>
-      <h2>Full academic CV</h2>
-    </div>
-    <p>The PDF CV contains the complete record: publications, conference activity, teaching, grants, industry engagement, and referees. The <a href="{{ site.baseurl }}/publications/" style="color:#fff">publications page</a> lists the research record in full.</p>
-    <a class="profile-button profile-button--primary" href="{{ site.baseurl }}/files/Xiaotian_Liu_CV.pdf">Download current CV (PDF)</a>
   </section>
 </div>

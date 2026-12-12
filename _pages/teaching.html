@@ -9,51 +9,44 @@ classes: wide profile-page
 {% assign site_profile = site.data.site_profile %}
 {% include site-profile-styles.html %}
 
-<div class="profile-shell">
-  <header class="profile-cv-header">
-    <p class="profile-eyebrow">Teaching &amp; learning</p>
-    <h1>Research-informed, applied teaching</h1>
-    <p class="profile-lead">{{ site_profile.teaching.overview }}</p>
+<div class="xl">
+  <header class="xl-head">
+    <p class="xl-label">Teaching &amp; learning</p>
+    <h1>Research-informed, <em>applied</em> teaching</h1>
+    <p class="xl-head__lead">{{ site_profile.teaching.overview }}</p>
   </header>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">2025–2026</p>
-      <h2>University of Queensland Business School</h2>
-    </div>
-    <ul class="profile-detail-list">
+  <section class="xl-sec">
+    <div class="xl-sec__title"><h2>University of Queensland Business School</h2><span class="xl-count">{{ site_profile.teaching.roles | size }}</span></div>
+    <ol class="xl-rows xl-rows--wide">
       {% for role in site_profile.teaching.roles %}
-      <li class="teaching-record">
-        <h3>{{ role.course }}</h3>
-        <p class="profile-item-meta">{{ role.level }} · {{ role.period }}</p>
-        <p class="profile-item-summary">{{ role.detail }}</p>
-        {% if role.metric %}<p class="teaching-rating">{{ role.metric }}</p>{% endif %}
+      <li class="xl-row">
+        <span class="xl-row__when">{{ role.period }}</span>
+        <div class="xl-row__main">
+          <h3>{{ role.course }}</h3>
+          <p class="xl-row__by">{{ role.detail }}</p>
+        </div>
+        <div class="xl-row__where">{{ role.level }}{% if role.metric %}<span class="xl-venue"><b>{{ role.metric }}</b></span>{% endif %}</div>
       </li>
       {% endfor %}
-    </ul>
+    </ol>
   </section>
 
-  <section class="profile-section">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Earlier roles</p>
-      <h2>Earlier teaching</h2>
-    </div>
-    <ul class="profile-detail-list">
+  <details class="xl-sec">
+    <summary><h2>Earlier teaching</h2><span class="xl-count">{{ site_profile.teaching.earlier | size }}</span><span class="xl-toggle"></span></summary>
+    <ol class="xl-rows xl-rows--wide">
       {% for role in site_profile.teaching.earlier %}
-      <li class="teaching-record">
-        <h3>{{ role.course }}</h3>
-        <p class="profile-item-meta">{{ role.level }} · {{ role.period }}</p>
-        <p class="profile-item-summary">{{ role.detail }}</p>
+      <li class="xl-row">
+        <span class="xl-row__when">{{ role.period }}</span>
+        <div class="xl-row__main">
+          <h3>{{ role.course }}</h3>
+          <p class="xl-row__by">{{ role.detail }}</p>
+        </div>
+        <div class="xl-row__where">{{ role.level }}</div>
       </li>
       {% endfor %}
-    </ul>
-  </section>
+    </ol>
+  </details>
 
-  <section class="profile-section profile-callout">
-    <div class="profile-section-heading">
-      <p class="profile-section-kicker">Development</p>
-      <h2>Professional learning</h2>
-    </div>
-    <p>{{ site_profile.teaching.development }}</p>
-  </section>
+  <p class="xl-note"><span class="xl-label">Professional learning</span> — {{ site_profile.teaching.development }}</p>
 </div>
