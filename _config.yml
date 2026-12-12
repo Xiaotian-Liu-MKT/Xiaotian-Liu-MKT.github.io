@@ -13,7 +13,7 @@ title                    : "Xiaotian Liu | Marketing Scholar"
 title_separator          : "-"
 name                     : &name "Xiaotian Liu"
 description              : &description "Marketing scholar and PhD Candidate at The University of Queensland researching AI-mediated consumer and service interactions, digital platforms, and prosocial behaviour."
-url                      : https://xiaotian-liu-mkt.github.io # the base hostname & protocol for your site
+url                      : https://xiaotianliu.me # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://github.com/Xiaotian-Liu-MKT/Xiaotian-Liu-MKT.github.io"
 
