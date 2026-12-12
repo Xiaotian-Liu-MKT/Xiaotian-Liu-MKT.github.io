@@ -37,7 +37,7 @@ classes: wide profile-page
   </section>
 
   <section class="xl-streams-wrap">
-    <p class="xl-label">Three streams</p>
+    <p class="xl-label">Two streams</p>
     <div class="xl-streams">
       {% for stream in site_profile.research_streams %}
       <article class="xl-stream">
