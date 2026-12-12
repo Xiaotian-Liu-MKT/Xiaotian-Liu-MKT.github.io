@@ -285,7 +285,7 @@ service_tools:
   tools:
     - name: Bayesian archetype model toolkit
       kind: Web tool · in development
-      detail: "Browser-based toolkit for estimating Bayesian mixed-membership (archetype) models that integrate open-ended text, scaled responses, and conjoint choices, following Kim and Allenby (2022). A collaboration with Professors Peter Popkowski Leszczyc and Greg Allenby, Hyowon Kim, YiChun Miriam Liu, and Zijing (Judy) Zhang; I contributed replication against the published results, testing, and bug fixes."
+      detail: "Browser-based toolkit for estimating Bayesian mixed-membership (archetype) models that integrate open-ended text, scaled responses, and conjoint choices, following Kim and Allenby (2022). A collaboration with Professors Peter Popkowski Leszczyc and Greg Allenby, Hyowon Kim, YiChun Miriam Liu, and Zijing (Judy) Zhang; I contributed replication against the published results, testing, and bug fixes, and am responsible for redesigning the project's architecture."
     - name: Charity AI Writing Assistant
       kind: Desktop app · MVP
       detail: "Local-first writing assistant for small Australian charities. It drafts grant applications, funder reports, donor newsletters, and social media posts from an organisation's own documents, shows the source of each fact, and checks drafts against compliance rules before a person approves them. Developed with Professor Peter Popkowski Leszczyc."
