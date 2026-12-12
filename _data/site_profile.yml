@@ -283,13 +283,22 @@ service_tools:
       period: 2025–Present
       detail: Providing strategic marketing and business plan consulting for an electric concrete truck startup, with a focus on market positioning and commercial scale-up.
   tools:
+    - name: Bayesian archetype model toolkit
+      kind: Web tool · in development
+      detail: "Browser-based toolkit for estimating Bayesian mixed-membership (archetype) models that integrate open-ended text, scaled responses, and conjoint choices, following Kim and Allenby (2022). The project is led by Professor Peter Popkowski Leszczyc; I contributed replication against the published results, testing, and bug fixes."
+    - name: Charity AI Writing Assistant
+      kind: Desktop app · MVP
+      detail: "Local-first writing assistant for small Australian charities. It drafts grant applications, funder reports, donor newsletters, and social media posts from an organisation's own documents, shows the source of each fact, and checks drafts against compliance rules before a person approves them."
     - name: LitRelevanceAI
+      kind: GitHub
       url: https://github.com/Xiaotian-Liu-MKT/LitRelevanceAI
       detail: Literature screening for relevance from research-database exports.
     - name: PaperFeed
+      kind: GitHub
       url: https://github.com/Xiaotian-Liu-MKT/paper-feed
       detail: Academic-paper RSS monitoring and keyword filtering.
     - name: GPT-as-Participants
+      kind: GitHub
       url: https://github.com/Xiaotian-Liu-MKT/GPT-as-participants
       detail: LLM-based experimental prototyping.
 

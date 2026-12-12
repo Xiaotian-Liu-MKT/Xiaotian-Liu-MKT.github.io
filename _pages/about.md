@@ -68,7 +68,7 @@ classes: wide profile-page
   <nav class="xl-index" aria-label="Sections">
     <a href="{{ site.baseurl }}/publications/"><strong>Publications</strong><span>{{ site_profile.featured_publications | size }} journal articles, {{ site_profile.revise_resubmit | size }} manuscripts in revision, and the full pipeline.</span></a>
     <a href="{{ site.baseurl }}/teaching/"><strong>Teaching</strong><span>Digital marketing, consumer research, and business analytics at The University of Queensland.</span></a>
-    <a href="{{ site.baseurl }}/service/"><strong>Service &amp; tools</strong><span>Academic service, co-supervision, industry engagement, and open research software.</span></a>
+    <a href="{{ site.baseurl }}/service/"><strong>Service &amp; tools</strong><span>Academic service, co-supervision, industry engagement, and research software.</span></a>
     <a href="{{ site.baseurl }}/cv-json/"><strong>CV</strong><span>Education, funding, research training, and the full CV as a PDF.</span></a>
   </nav>
 </div>

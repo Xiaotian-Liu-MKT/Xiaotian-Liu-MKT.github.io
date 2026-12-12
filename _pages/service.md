@@ -41,12 +41,12 @@ classes: wide profile-page
   </section>
 
   <section class="xl-sec">
-    <div class="xl-sec__title"><h2>Open research software</h2><span class="xl-count">{{ site_profile.service_tools.tools | size }}</span></div>
+    <div class="xl-sec__title"><h2>Research software and tools</h2><span class="xl-count">{{ site_profile.service_tools.tools | size }}</span></div>
     <ol class="xl-rows xl-rows--two">
       {% for tool in site_profile.service_tools.tools %}
       <li class="xl-row">
-        <span class="xl-row__when">GitHub</span>
-        <div class="xl-row__main"><h3><a href="{{ tool.url }}">{{ tool.name }}</a></h3><p class="xl-row__by">{{ tool.detail }}</p></div>
+        <span class="xl-row__when">{{ tool.kind }}</span>
+        <div class="xl-row__main"><h3>{% if tool.url %}<a href="{{ tool.url }}">{{ tool.name }}</a>{% else %}{{ tool.name }}{% endif %}</h3><p class="xl-row__by">{{ tool.detail }}</p></div>
       </li>
       {% endfor %}
     </ol>
