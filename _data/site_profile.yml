@@ -17,57 +17,62 @@ profile:
 
 research_directions:
   - title: AI in marketing
-    summary: How AI, visible or behind the scenes, changes what consumers accept, trust, and choose.
+    x: 150
+    y: 145
+    label_x: 34
+    label_y: 16
+    anchor: start
   - title: Service and prosocial behaviour
-    summary: How service agents and communication design shape consumer emotion, giving, and volunteering.
+    x: 270
+    y: 145
+    label_x: 386
+    label_y: 16
+    anchor: end
   - title: Digital platforms and pricing
-    summary: How auction design, price information, and platform incentives shape valuation and behaviour.
+    x: 210
+    y: 250
+    label_x: 210
+    label_y: 388
+    anchor: middle
 
 research_map:
   - title: "Backstage AI, Frontline Consequences: Training Provenance and Acceptance of Human-Delivered Services"
     venue: Journal of the Academy of Marketing Science
-    status: revise and resubmit (2nd round)
-    ai: true
-    service: true
-    platform: false
+    status: "revise and resubmit (2nd round)"
+    x: 195
+    y: 100
   - title: "Frontline Automation in Triadic Prosocial Service Systems: Donor Self-Appraisal and Donor-Directed Design"
     venue: Journal of Service Research
-    status: revise and resubmit (2nd round)
-    ai: true
-    service: true
-    platform: false
+    status: "revise and resubmit (2nd round)"
+    x: 225
+    y: 100
   - title: "When Algorithmic Incentives Backfire: Platform Incentive Task Mode and Customer-Directed Service Sabotage"
     venue: Information Systems Research
-    status: under review (1st round)
-    ai: false
-    service: true
-    platform: true
+    status: "under review (1st round)"
+    x: 258
+    y: 212
   - title: "Single versus Multiple Volunteer Depictions: The Role of Anticipated Collective Effervescence in Volunteer Recruitment"
     venue: European Journal of Marketing
     status: "2026"
     doi: https://doi.org/10.1108/EJM-09-2025-0742
-    ai: false
-    service: true
-    platform: false
+    x: 300
+    y: 105
   - title: "When Less Is Not More: Why Polite Communication Outperforms Minimal Interaction in Embarrassing Service Encounters"
     venue: Working paper
-    status: preparing for submission
-    ai: false
-    service: true
-    platform: false
-  - title: Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions
+    status: "preparing for submission"
+    x: 326
+    y: 138
+  - title: "Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions"
     venue: European Journal of Marketing
     status: "2026"
     doi: https://doi.org/10.1108/EJM-03-2026-0215
-    ai: false
-    service: false
-    platform: true
+    x: 195
+    y: 315
   - title: "Borrowed Premiums in Comparable-Sales Valuation: Evidence from Digital Collectibles"
     venue: Journal of the Academy of Marketing Science
-    status: under review (1st round)
-    ai: false
-    service: false
-    platform: true
+    status: "under review (1st round)"
+    x: 225
+    y: 315
 
 featured_publications:
   - title: Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions

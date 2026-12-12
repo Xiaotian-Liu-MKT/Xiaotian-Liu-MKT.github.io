@@ -36,30 +36,34 @@ classes: wide profile-page
     </div>
   </section>
 
-  <section class="xl-map-wrap">
+  <section class="xl-venn-wrap">
     <p class="xl-label">Three overlapping directions</p>
-    <div class="xl-map">
-      <ol class="xl-map__legend">
-        {% for dir in site_profile.research_directions %}
-        <li><b>{{ dir.title }}</b><span>{{ dir.summary }}</span></li>
-        {% endfor %}
-      </ol>
-      <div class="xl-map__head" aria-hidden="true">
-        <span></span>
-        {% for dir in site_profile.research_directions %}<span class="xl-map__col"><i></i><em>{{ dir.title }}</em></span>{% endfor %}
-      </div>
-      <ol class="xl-map__rows">
+    <div class="xl-venn">
+      <svg class="xl-venn__figure" viewBox="0 0 420 398" role="img" aria-label="Three overlapping circles for the research directions, with each paper placed in the directions it belongs to">
+        {% for dir in site_profile.research_directions %}<circle class="xl-venn__circle" cx="{{ dir.x }}" cy="{{ dir.y }}" r="115"></circle>{% endfor %}
+        {% for dir in site_profile.research_directions %}<text class="xl-venn__label" x="{{ dir.label_x }}" y="{{ dir.label_y }}" text-anchor="{{ dir.anchor }}">{{ dir.title }}</text>{% endfor %}
+        {% for paper in site_profile.research_map %}<g class="xl-venn__dot" data-paper="{{ forloop.index }}"><circle cx="{{ paper.x }}" cy="{{ paper.y }}" r="11.5"></circle><text x="{{ paper.x }}" y="{{ paper.y }}" dy="3.6" text-anchor="middle">{{ forloop.index }}</text></g>{% endfor %}
+      </svg>
+      <ol class="xl-venn__list">
         {% for paper in site_profile.research_map %}
-        <li class="xl-map__row">
-          <div class="xl-map__paper">{% if paper.doi %}<a href="{{ paper.doi }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}<span class="xl-venue"><b>{{ paper.venue }}</b> · {{ paper.status }}</span></div>
-          <span class="xl-dot{% if paper.ai %} is-on{% endif %}"{% if paper.ai %} role="img" aria-label="AI in marketing"{% endif %}></span>
-          <span class="xl-dot{% if paper.service %} is-on{% endif %}"{% if paper.service %} role="img" aria-label="Service and prosocial behaviour"{% endif %}></span>
-          <span class="xl-dot{% if paper.platform %} is-on{% endif %}"{% if paper.platform %} role="img" aria-label="Digital platforms and pricing"{% endif %}></span>
-        </li>
+        <li data-paper="{{ forloop.index }}"><span class="xl-venn__no">{{ forloop.index }}</span><div>{% if paper.doi %}<a href="{{ paper.doi }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}<span class="xl-venn__venue"><b>{{ paper.venue }}</b> · {{ paper.status }}</span></div></li>
         {% endfor %}
       </ol>
     </div>
   </section>
+  <script>
+    (function () {
+      var root = document.querySelector('.xl-venn');
+      if (!root) return;
+      function mark(id, on) {
+        root.querySelectorAll('[data-paper="' + id + '"]').forEach(function (el) { el.classList.toggle('is-active', on); });
+      }
+      root.querySelectorAll('[data-paper]').forEach(function (el) {
+        el.addEventListener('mouseenter', function () { mark(el.getAttribute('data-paper'), true); });
+        el.addEventListener('mouseleave', function () { mark(el.getAttribute('data-paper'), false); });
+      });
+    })();
+  </script>
 
   <nav class="xl-index" aria-label="Sections">
     <a href="{{ site.baseurl }}/publications/"><strong>Publications</strong><span>{{ site_profile.featured_publications | size }} journal articles, {{ site_profile.revise_resubmit | size }} manuscripts in revision, and the full pipeline.</span></a>
