@@ -15,6 +15,47 @@ profile:
   methods: Behavioural experiments, online and field studies, platform and secondary data analysis, predictive modelling, choice modelling, Bayesian modelling, and biometric measurement.
   doctoral_status: Thesis examination passed; outcome approved by the Dean of the Graduate School. Degree conferral expected by the end of 2026.
 
+research_streams:
+  - title: AI and the service encounter
+    summary: >-
+      How AI that consumers rarely see, such as AI used to train service providers, and how service
+      agents and communication design shape acceptance of services and consumer emotion. This stream
+      includes my dissertation on self-conscious emotion management in service interactions.
+    papers:
+      - title: "Backstage AI, Frontline Consequences: Training Provenance and Acceptance of Human-Delivered Services"
+        venue: Journal of the Academy of Marketing Science
+        status: revise and resubmit (2nd round)
+      - title: "Frontline Automation in Triadic Prosocial Service Systems: Donor Self-Appraisal and Donor-Directed Design"
+        venue: Journal of Service Research
+        status: revise and resubmit (2nd round)
+      - title: "When Less Is Not More: Why Polite Communication Outperforms Minimal Interaction in Embarrassing Service Encounters"
+        venue: Working paper
+        status: preparing for submission
+  - title: Platform design and price formation in digital markets
+    summary: >-
+      How auction design, displayed price information, and platform incentives shape valuation,
+      bidding, and prices on digital platforms.
+    papers:
+      - title: Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions
+        venue: European Journal of Marketing
+        status: "2026"
+        doi: https://doi.org/10.1108/EJM-03-2026-0215
+      - title: "Borrowed Premiums in Comparable-Sales Valuation: Evidence from Digital Collectibles"
+        venue: Journal of the Academy of Marketing Science
+        status: under review (1st round)
+      - title: "When Algorithmic Incentives Backfire: Platform Incentive Task Mode and Customer-Directed Service Sabotage"
+        venue: Information Systems Research
+        status: under review (1st round)
+  - title: Prosocial and sustainable consumer behaviour
+    summary: >-
+      How communication and message design shape volunteering, giving, and consumer responses to
+      firms' sustainability claims.
+    papers:
+      - title: "Single versus Multiple Volunteer Depictions: The Role of Anticipated Collective Effervescence in Volunteer Recruitment"
+        venue: European Journal of Marketing
+        status: "2026"
+        doi: https://doi.org/10.1108/EJM-09-2025-0742
+
 featured_publications:
   - title: Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions
     authors: Liu, X., Meng, L., Han, J., & Popkowski Leszczyc, P. T. L.

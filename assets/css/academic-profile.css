@@ -144,6 +144,27 @@ layout: null
   .profile-card { padding: .9rem; }
 }
 
+.profile-hero--photo { align-items: center; display: grid; gap: 2.5rem; grid-template-columns: minmax(0, 1fr) auto; }
+.profile-hero-text { min-width: 0; }
+.profile-portrait { border: 1px solid var(--profile-line); box-shadow: 6px 6px 0 rgba(0, 108, 103, .12); display: block; height: auto; width: clamp(150px, 19vw, 210px); }
+.profile-streams { display: grid; gap: 1.75rem; }
+.profile-stream { border-left: 3px solid var(--profile-accent); min-width: 0; padding: .1rem 0 .1rem 1.15rem; }
+.profile-stream h3 { font-family: "Iowan Old Style", Georgia, serif; font-size: 1.28rem; line-height: 1.25; margin: 0 0 .4rem; }
+.page__content .profile-stream-summary { color: var(--profile-muted); font-size: 1rem; line-height: 1.6; margin: 0 0 .6rem; max-width: 52rem; }
+.profile-stream-more { margin-top: 1.5rem; }
+.profile-stream ul { list-style: none; margin: 0; padding: 0; }
+.page__content .profile-stream li { border-top: 1px solid var(--profile-line); font-size: .98rem; line-height: 1.45; margin: 0; overflow-wrap: anywhere; padding: .6rem 0; }
+.profile-stream li a { color: inherit; text-decoration-color: var(--profile-accent); text-underline-offset: .16em; }
+.page__content .profile-stream-venue { color: var(--profile-muted); display: block; font-family: "Trebuchet MS", sans-serif; font-size: .82rem; line-height: 1.4; margin-top: .2rem; }
+
+@media (max-width: 720px) {
+  .profile-hero--photo { gap: 1.1rem; grid-template-columns: 1fr; }
+  .profile-portrait { order: -1; width: 112px; box-shadow: 4px 4px 0 rgba(0, 108, 103, .12); }
+  .profile-streams { gap: 1.4rem; }
+  .profile-stream { padding-left: .85rem; }
+  .profile-stream h3 { font-size: 1.14rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: .01ms !important;
