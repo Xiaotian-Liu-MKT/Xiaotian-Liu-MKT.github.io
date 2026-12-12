@@ -36,20 +36,28 @@ classes: wide profile-page
     </div>
   </section>
 
-  <section class="xl-streams-wrap">
-    <p class="xl-label">Two streams</p>
-    <div class="xl-streams">
-      {% for stream in site_profile.research_streams %}
-      <article class="xl-stream">
-        <h2>{{ stream.title }}</h2>
-        <p class="xl-stream__summary">{{ stream.summary }}</p>
-        <ul>
-          {% for paper in stream.papers %}
-          <li>{% if paper.doi %}<a href="{{ paper.doi }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}<span class="xl-venue"><b>{{ paper.venue }}</b> · {{ paper.status }}</span></li>
-          {% endfor %}
-        </ul>
-      </article>
-      {% endfor %}
+  <section class="xl-map-wrap">
+    <p class="xl-label">Three overlapping directions</p>
+    <div class="xl-map">
+      <ol class="xl-map__legend">
+        {% for dir in site_profile.research_directions %}
+        <li><b>{{ dir.title }}</b><span>{{ dir.summary }}</span></li>
+        {% endfor %}
+      </ol>
+      <div class="xl-map__head" aria-hidden="true">
+        <span></span>
+        {% for dir in site_profile.research_directions %}<span class="xl-map__col"><i></i><em>{{ dir.title }}</em></span>{% endfor %}
+      </div>
+      <ol class="xl-map__rows">
+        {% for paper in site_profile.research_map %}
+        <li class="xl-map__row">
+          <div class="xl-map__paper">{% if paper.doi %}<a href="{{ paper.doi }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}<span class="xl-venue"><b>{{ paper.venue }}</b> · {{ paper.status }}</span></div>
+          <span class="xl-dot{% if paper.ai %} is-on{% endif %}"{% if paper.ai %} role="img" aria-label="AI in marketing"{% endif %}></span>
+          <span class="xl-dot{% if paper.service %} is-on{% endif %}"{% if paper.service %} role="img" aria-label="Service and prosocial behaviour"{% endif %}></span>
+          <span class="xl-dot{% if paper.platform %} is-on{% endif %}"{% if paper.platform %} role="img" aria-label="Digital platforms and pricing"{% endif %}></span>
+        </li>
+        {% endfor %}
+      </ol>
     </div>
   </section>
 

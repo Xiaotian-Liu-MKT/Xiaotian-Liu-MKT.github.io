@@ -15,42 +15,59 @@ profile:
   methods: Behavioural experiments, online and field studies, platform and secondary data analysis, predictive modelling, choice modelling, Bayesian modelling, and biometric measurement.
   doctoral_status: Thesis examination passed; outcome approved by the Dean of the Graduate School. Degree conferral expected by the end of 2026.
 
-research_streams:
-  - title: AI, service encounters, and prosocial behaviour
-    summary: >-
-      How AI that consumers rarely see, such as AI used to train service providers, and how service
-      agents and communication design shape acceptance of services, consumer emotion, giving, and
-      volunteering. This stream includes my dissertation on self-conscious emotion management in
-      service interactions.
-    papers:
-      - title: "Backstage AI, Frontline Consequences: Training Provenance and Acceptance of Human-Delivered Services"
-        venue: Journal of the Academy of Marketing Science
-        status: revise and resubmit (2nd round)
-      - title: "Frontline Automation in Triadic Prosocial Service Systems: Donor Self-Appraisal and Donor-Directed Design"
-        venue: Journal of Service Research
-        status: revise and resubmit (2nd round)
-      - title: "Single versus Multiple Volunteer Depictions: The Role of Anticipated Collective Effervescence in Volunteer Recruitment"
-        venue: European Journal of Marketing
-        status: "2026"
-        doi: https://doi.org/10.1108/EJM-09-2025-0742
-      - title: "When Less Is Not More: Why Polite Communication Outperforms Minimal Interaction in Embarrassing Service Encounters"
-        venue: Working paper
-        status: preparing for submission
-  - title: Platform design and price formation in digital markets
-    summary: >-
-      How auction design, displayed price information, and platform incentives shape valuation,
-      bidding, and prices on digital platforms.
-    papers:
-      - title: Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions
-        venue: European Journal of Marketing
-        status: "2026"
-        doi: https://doi.org/10.1108/EJM-03-2026-0215
-      - title: "Borrowed Premiums in Comparable-Sales Valuation: Evidence from Digital Collectibles"
-        venue: Journal of the Academy of Marketing Science
-        status: under review (1st round)
-      - title: "When Algorithmic Incentives Backfire: Platform Incentive Task Mode and Customer-Directed Service Sabotage"
-        venue: Information Systems Research
-        status: under review (1st round)
+research_directions:
+  - title: AI in marketing
+    summary: How AI, visible or behind the scenes, changes what consumers accept, trust, and choose.
+  - title: Service and prosocial behaviour
+    summary: How service agents and communication design shape consumer emotion, giving, and volunteering.
+  - title: Digital platforms and pricing
+    summary: How auction design, price information, and platform incentives shape valuation and behaviour.
+
+research_map:
+  - title: "Backstage AI, Frontline Consequences: Training Provenance and Acceptance of Human-Delivered Services"
+    venue: Journal of the Academy of Marketing Science
+    status: revise and resubmit (2nd round)
+    ai: true
+    service: true
+    platform: false
+  - title: "Frontline Automation in Triadic Prosocial Service Systems: Donor Self-Appraisal and Donor-Directed Design"
+    venue: Journal of Service Research
+    status: revise and resubmit (2nd round)
+    ai: true
+    service: true
+    platform: false
+  - title: "When Algorithmic Incentives Backfire: Platform Incentive Task Mode and Customer-Directed Service Sabotage"
+    venue: Information Systems Research
+    status: under review (1st round)
+    ai: false
+    service: true
+    platform: true
+  - title: "Single versus Multiple Volunteer Depictions: The Role of Anticipated Collective Effervescence in Volunteer Recruitment"
+    venue: European Journal of Marketing
+    status: "2026"
+    doi: https://doi.org/10.1108/EJM-09-2025-0742
+    ai: false
+    service: true
+    platform: false
+  - title: "When Less Is Not More: Why Polite Communication Outperforms Minimal Interaction in Embarrassing Service Encounters"
+    venue: Working paper
+    status: preparing for submission
+    ai: false
+    service: true
+    platform: false
+  - title: Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions
+    venue: European Journal of Marketing
+    status: "2026"
+    doi: https://doi.org/10.1108/EJM-03-2026-0215
+    ai: false
+    service: false
+    platform: true
+  - title: "Borrowed Premiums in Comparable-Sales Valuation: Evidence from Digital Collectibles"
+    venue: Journal of the Academy of Marketing Science
+    status: under review (1st round)
+    ai: false
+    service: false
+    platform: true
 
 featured_publications:
   - title: Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions
@@ -146,26 +163,6 @@ revise_resubmit:
     venue: Journal of Business Ethics
     ranking: ABS 3; ABDC A
     note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
-  - title: "Name-Based Direct Address in AI-Driven Sustainable Recommendations: Self-Accountability and Recommendation Modality"
-    authors: Liu, X., Haratbar, H. R., Nguyen, M., & Nham, T. P.
-    status: revise and resubmit (2nd round)
-    venue: Journal of Strategic Marketing
-    ranking: ABDC A
-  - title: Do Synthetic Consumers Browse? Journey Compression in Generative-AI Representations of the Online Shopping Journey
-    authors: Liu, X., & Nguyen, Q. N.
-    status: revise and resubmit (2nd round)
-    venue: Journal of Internet Commerce
-  - title: "When Empathic GenAI Becomes a Digital Companion: Relational Interpretations of AI in Digital Health Services"
-    authors: Zhou, Y., Liu, X., Nguyen, M., Song, X., & Cheng, M.
-    status: revise and resubmit (2nd round)
-    venue: Behaviour & Information Technology
-    ranking: ABDC A
-  - title: "Employee Voice Under AI Supervision: The Roles of Justice, Credibility, and Workplace Inclusion"
-    authors: Nguyen, M., Cao, T. T., Nham, T., Liu, X., & Zhang, Y.
-    status: revise and resubmit (2nd round)
-    venue: Employee Relations
-    ranking: ABDC A
-
 under_review:
   - title: "Borrowed Premiums in Comparable-Sales Valuation: Evidence from Digital Collectibles"
     authors: Chen, D., Liu, X., Popkowski Leszczyc, P. T. L., & Wang, Z.
@@ -178,33 +175,6 @@ under_review:
     status: under review (1st round)
     venue: Information Systems Research
     ranking: ABS 4*; ABDC A*
-  - title: Assortment Organization and Negative Review Spillover in Online Food Retail
-    authors: Chen, D., Haratbar, H. R., Hou, J., Liu, X., & Yu, X.
-    status: under review (1st round)
-    venue: Journal of Business Research
-    ranking: ABS 3; ABDC A
-    note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
-  - title: "When Circular Endpoints Increase Acquisition Intentions: Compensatory Green Beliefs and the Role of Environmental Impact Salience"
-    authors: Chen, D., Haratbar, H. R., Hou, J., Liu, X., & Yu, X.
-    status: under review (1st round)
-    venue: Business Strategy and the Environment
-    ranking: ABS 3; ABDC A
-    note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
-  - title: "Fewer and later: Registration for FEMA Individual Assistance among older households in U.S. disasters"
-    authors: Liu, X., Song, X., Wu, M., & Ren, Z.
-    status: under review (1st round)
-    venue: International Journal of Disaster Risk Reduction
-    ranking: ABDC A
-  - title: "Explainable AI in Human-AI Collaboration: A Systematic Review and Socio-Cognitive Coordination Framework"
-    authors: Su, Y., Wu, J., Liu, X., & Zhao, S.
-    status: under review (1st round)
-    venue: Information Processing and Management
-    ranking: JCR Q1
-  - title: "Chapter 4. Human-Robot Interaction and Collaboration"
-    authors: Goyeneche, D., & Liu, X.
-    status: book chapter under revision; not yet accepted
-    venue: "A Research Agenda for Service and Social Robots (F. Seyitoğlu, S. Ivanov, & C. Webster, Eds.), Edward Elgar Publishing"
-
 working_papers:
   - title: "When Less Is Not More: Why Polite Communication Outperforms Minimal Interaction in Embarrassing Service Encounters"
     authors: Liu, X., Pontes, N., & Popkowski Leszczyc, P. T. L.
