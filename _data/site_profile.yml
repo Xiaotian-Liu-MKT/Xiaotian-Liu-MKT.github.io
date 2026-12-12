@@ -8,12 +8,12 @@ profile:
   linkedin: https://www.linkedin.com/in/xiaotian-liu-806379187/
   github: https://github.com/Xiaotian-Liu-MKT
   research_statement: >-
-    I study how AI cues, platform design, recommendation interfaces, online auctions,
-    immersive commerce, and marketplace claims shape consumer judgement and market outcomes.
-    My work focuses especially on sustainable and prosocial behaviour, digital marketing,
-    and AI-mediated service interactions.
-  methods: Behavioural experiments, online and field studies, platform and secondary data, predictive modelling, and AI-assisted research workflows.
-  doctoral_status: Written examiner reports received; oral examination scheduled for late August 2026; degree completion anticipated in 2026.
+    I study how AI and digital platforms shape consumer judgement and behaviour, particularly in
+    service, prosocial, and sustainable consumption settings. I work across quantitative marketing
+    and consumer behaviour, combining behavioural experiments on AI-mediated services and giving
+    with quantitative models of bidding, pricing, and valuation on digital platforms.
+  methods: Behavioural experiments, online and field studies, platform and secondary data analysis, predictive modelling, choice modelling, Bayesian modelling, and biometric measurement.
+  doctoral_status: Thesis examination passed; outcome approved by the Dean of the Graduate School. Degree conferral expected by the end of 2026.
 
 featured_publications:
   - title: Temporal Overlap, Valuation Uncertainty and Price Formation in Digital Auctions
@@ -28,96 +28,290 @@ featured_publications:
     citation: Advance online publication (2026)
     ranking: ABS 3; ABDC A*
     doi: https://doi.org/10.1108/EJM-09-2025-0742
+    note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
+  - title: "Translating GenAI Salience into Reported Action: Prior AI Hiring Engagement and Corporate Disclosure"
+    authors: Yu, X., Chen, D., Liu, X., Nguyen, T. H., & Nguyen, Q. N.
+    journal: Journal of Enterprise Information Management
+    citation: Forthcoming
+    ranking: ABDC A
+  - title: "Enterprise GenAI Deployment, Environmental Externalities, and Consumer Accountability Responses: Attribution of Blame and Reduced Intention to Transact"
+    authors: Liu, X., Haratbar, H. R., & Zhou, X.
+    journal: Journal of Enterprise Information Management
+    citation: Advance online publication (2026)
+    ranking: ABDC A
+    doi: https://doi.org/10.1108/JEIM-03-2026-0487
   - title: "When AI disclosure makes charities seem less communal: The downside of disclosing AI-generated suggested donation amounts"
     authors: Liu, X., Song, X., & Nguyen, M.
     journal: Journal of Retailing and Consumer Services
     citation: 94, 104968 (2027)
     ranking: ABDC A
     doi: https://doi.org/10.1016/j.jretconser.2026.104968
+  - title: The reference price effect of historical price lists in online auctions
+    authors: Liu, X., & Popkowski Leszczyc, P. T. L.
+    journal: Journal of Retailing and Consumer Services
+    citation: 71, 103183 (2023)
+    ranking: ABDC A
+    doi: https://doi.org/10.1016/j.jretconser.2022.103183
   - title: "From image to expression: how social image drives plant-based meat purchase intention"
     authors: Li, J., Haratbar, H. R., & Liu, X.
     journal: Food Quality and Preference
     citation: 143, 105943 (2026)
     ranking: ABDC A
     doi: https://doi.org/10.1016/j.foodqual.2026.105943
-  - title: "I Value the Future, but We Value the Past: The Impact of Self-Construal on Nostalgia Versus Forestalgia Narrative Ads"
+  - title: "‘I’ Value the Future, but ‘We’ Value the Past: The Impact of Self-Construal on Nostalgia Versus Forestalgia Narrative Ads"
     authors: Wu, M., Shou, Z., Su, S. J., & Liu, X.
     journal: Psychology & Marketing
-    citation: 42, 727–740 (2025)
+    citation: 42(3), 727–740 (2025)
     ranking: ABS 3; ABDC A
     doi: https://doi.org/10.1002/mar.22148
-  - title: The reference price effect of historical price lists in online auctions
-    authors: Liu, X., & Popkowski Leszczyc, P. T. L.
-    journal: Journal of Retailing and Consumer Services
-    citation: 2023, 103183
-    ranking: ABDC A
-    doi: https://doi.org/10.1016/j.jretconser.2022.103183
+  - title: "Acceptance of Human Trust in Artificial Intelligence and Its Neurocognitive Mechanisms: An Empirical Study and Meta-Analysis of Neuroscience Experiments"
+    authors: Wu, J., Zhang, D., Liu, T., Liu, X., & Zhao, S.
+    journal: Journal of Industrial Engineering and Engineering Management
+    citation: 38(1), 60–73 (2024)
+    doi: https://doi.org/10.13587/j.cnki.jieem.2024.01.005
+    note: Published in Chinese.
 
-pipeline:
-  - title: Can Robots Replace Human Fundraisers? The Role of Moral Self-Awareness in Charitable Giving
-    authors: Liu, X., Pontes, N., & Popkowski Leszczyc, P. T. L.
-    status: under review (1st round)
-    venue: Journal of Service Research
-    ranking: ABS 4; ABDC A*
-  - title: AI-trained service providers? NO! The mediating role of perceived tacit knowledge
+book_chapters:
+  - title: "Chapter 11: The Future of Immersive Commerce"
+    authors: Liu, X., & Sun, D.
+    book: "Beyond the Screen: How Immersive Technologies Reshape Marketing"
+    editors: M. Nguyen & Y. Zhang (Eds.)
+    publisher: Emerald Publishing
+    status: accepted for publication
+  - title: "Chapter 2: Data Foundations of AI Marketing"
+    authors: Liu, X., & Goyeneche, D.
+    book: "AI in Marketing: From Augmented Intelligence to Autonomous Markets"
+    editors: M. Nguyen & Y. Zhang (Eds.)
+    publisher: Springer Nature
+    status: accepted for publication
+  - title: "Chapter 3: Predictive AI in Decision Support"
+    authors: Liu, X., Song, X., & Liu, M. T.
+    book: "AI in Marketing: From Augmented Intelligence to Autonomous Markets"
+    editors: M. Nguyen & Y. Zhang (Eds.)
+    publisher: Springer Nature
+    status: accepted for publication
+
+revise_resubmit:
+  - title: "Backstage AI, Frontline Consequences: Training Provenance and Acceptance of Human-Delivered Services"
     authors: Liu, X., Goyeneche, D., Haratbar, H. R., Pontes, N., & Popkowski Leszczyc, P. T. L.
-    status: under review (1st round)
+    status: revise and resubmit (2nd round)
     venue: Journal of the Academy of Marketing Science
     ranking: ABS 4*; ABDC A*
     note: Corresponding author.
+  - title: "Frontline Automation in Triadic Prosocial Service Systems: Donor Self-Appraisal and Donor-Directed Design"
+    authors: Liu, X., Pontes, N., & Popkowski Leszczyc, P. T. L.
+    status: revise and resubmit (2nd round)
+    venue: Journal of Service Research
+    ranking: ABS 4; ABDC A*
+  - title: "When Hotels Revise Sustainability Goals: A Paradox Theory Perspective on Perceived Green-Rinsing and Consumer Evaluation"
+    authors: Cao, T. T., Nguyen, M., Liu, X., & Nham, T. P.
+    status: revise and resubmit (2nd round)
+    venue: International Journal of Hospitality Management
+    ranking: ABS 3; ABDC A*
+  - title: "AI-Curated Sustainable Hotel Hopping: A Push-Pull-Mooring Perspective on Travelers’ Delegation Decisions"
+    authors: Cao, T. T., Nham, T. P., Nguyen, M., Liu, X., & Cheah, I.
+    status: revise and resubmit (2nd round)
+    venue: International Journal of Hospitality Management
+    ranking: ABS 3; ABDC A*
+  - title: Later Legal Requirements and Moral Credit for Earlier Corporate Responsibility
+    authors: Chen, D., Haratbar, H. R., Hou, J., Liu, X., & Yu, X.
+    status: revise and resubmit (2nd round)
+    venue: Journal of Business Ethics
+    ranking: ABS 3; ABDC A
+    note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
+  - title: "Name-Based Direct Address in AI-Driven Sustainable Recommendations: Self-Accountability and Recommendation Modality"
+    authors: Liu, X., Haratbar, H. R., Nguyen, M., & Nham, T. P.
+    status: revise and resubmit (2nd round)
+    venue: Journal of Strategic Marketing
+    ranking: ABDC A
   - title: Do Synthetic Consumers Browse? Journey Compression in Generative-AI Representations of the Online Shopping Journey
-    authors: Liu, X.
-    status: under review (1st round)
+    authors: Liu, X., & Nguyen, Q. N.
+    status: revise and resubmit (2nd round)
     venue: Journal of Internet Commerce
-  - title: "Bidding Under Exposure Risk: How Auction Format Shapes Bidding Strategies in Multi-Item Auctions"
-    authors: Liu, X., Popkowski Leszczyc, P. T. L., & Allenby, G. M.
-    status: Target journal
-    venue: Marketing Science
+  - title: "When Empathic GenAI Becomes a Digital Companion: Relational Interpretations of AI in Digital Health Services"
+    authors: Zhou, Y., Liu, X., Nguyen, M., Song, X., & Cheng, M.
+    status: revise and resubmit (2nd round)
+    venue: Behaviour & Information Technology
+    ranking: ABDC A
+  - title: "Employee Voice Under AI Supervision: The Roles of Justice, Credibility, and Workplace Inclusion"
+    authors: Nguyen, M., Cao, T. T., Nham, T., Liu, X., & Zhang, Y.
+    status: revise and resubmit (2nd round)
+    venue: Employee Relations
+    ranking: ABDC A
+
+under_review:
+  - title: "Borrowed Premiums in Comparable-Sales Valuation: Evidence from Digital Collectibles"
+    authors: Chen, D., Liu, X., Popkowski Leszczyc, P. T. L., & Wang, Z.
+    status: under review (1st round)
+    venue: Journal of the Academy of Marketing Science
     ranking: ABS 4*; ABDC A*
+    note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
+  - title: "When Algorithmic Incentives Backfire: Platform Incentive Task Mode and Customer-Directed Service Sabotage"
+    authors: Zheng, Y.-H., Hou, Y., Lin, L.-Z., Zhang, Y.-Z., Song, X., & Liu, X.
+    status: under review (1st round)
+    venue: Information Systems Research
+    ranking: ABS 4*; ABDC A*
+  - title: Assortment Organization and Negative Review Spillover in Online Food Retail
+    authors: Chen, D., Haratbar, H. R., Hou, J., Liu, X., & Yu, X.
+    status: under review (1st round)
+    venue: Journal of Business Research
+    ranking: ABS 3; ABDC A
+    note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
+  - title: "When Circular Endpoints Increase Acquisition Intentions: Compensatory Green Beliefs and the Role of Environmental Impact Salience"
+    authors: Chen, D., Haratbar, H. R., Hou, J., Liu, X., & Yu, X.
+    status: under review (1st round)
+    venue: Business Strategy and the Environment
+    ranking: ABS 3; ABDC A
+    note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
+  - title: "Fewer and later: Registration for FEMA Individual Assistance among older households in U.S. disasters"
+    authors: Liu, X., Song, X., Wu, M., & Ren, Z.
+    status: under review (1st round)
+    venue: International Journal of Disaster Risk Reduction
+    ranking: ABDC A
+  - title: "Explainable AI in Human-AI Collaboration: A Systematic Review and Socio-Cognitive Coordination Framework"
+    authors: Su, Y., Wu, J., Liu, X., & Zhao, S.
+    status: under review (1st round)
+    venue: Information Processing and Management
+    ranking: JCR Q1
+  - title: "Chapter 4. Human-Robot Interaction and Collaboration"
+    authors: Goyeneche, D., & Liu, X.
+    status: book chapter under revision; not yet accepted
+    venue: "A Research Agenda for Service and Social Robots (F. Seyitoğlu, S. Ivanov, & C. Webster, Eds.), Edward Elgar Publishing"
+
+working_papers:
+  - title: "When Less Is Not More: Why Polite Communication Outperforms Minimal Interaction in Embarrassing Service Encounters"
+    authors: Liu, X., Pontes, N., & Popkowski Leszczyc, P. T. L.
+    status: preparing for submission
+    venue: "Target: International Journal of Research in Marketing"
+    ranking: ABS 4; ABDC A*
+  - title: "Value Revelation Through Absence: How Dispossession Reshapes Consumer Valuation and Market Response"
+    authors: He, Y., Popkowski Leszczyc, P. T. L., & Liu, X.
+    status: working paper
+    venue: "Target: Journal of Consumer Research"
+    ranking: ABS 4*; ABDC A*
+  - title: "Beyond Green Tourism: How Consumers Trade Off Sustainable Destination Attributes Across China and Australia"
+    authors: Popkowski Leszczyc, P. T. L., Liu, X., Gonzalez Arcos, C. F., & Haruvy, E.
+    status: working paper
+    venue: "Target: Journal of Travel Research"
+    ranking: ABS 4; ABDC A*
+  - title: "Matching Claims to Evidence in Generative AI-Supported Higher Education: Perceived Support, Model-Inferred Interaction Cues, and Assessment Conditions"
+    authors: Liu, X.
+    status: working paper
+    venue: "Target: Studies in Higher Education"
+    ranking: ABS 3; ABDC A
+  - title: Exaggerated or fabricated? Consumer backlash against AI washing in tourism
+    authors: Liu, G. G., Liu, X., Chen, S., & Septianto, F.
+    status: preparing for submission
+    venue: "Target: Annals of Tourism Research"
+    ranking: ABS 4; ABDC A*
+
+conferences:
+  - year: 2026
+    title: Place Embedded Sustainability and Nature Based Destination Choice
+    authors: Popkowski Leszczyc, P. T. L., Gonzalez Arcos, C. F., Haruvy, E., Liu, X., & Mo, M.
+    event: Paper accepted for oral presentation at the ANZMAC Annual Conference, Auckland, New Zealand
+  - year: 2026
+    title: AI-trained service providers? NO! The mediating role of perceived tacit knowledge
+    authors: Liu, X., Goyeneche, D., Haratbar, H. R., Pontes, N., & Popkowski Leszczyc, P. T. L.
+    event: Competitive paper presented at the Association for Consumer Research Annual Conference, Chicago, IL, USA
+  - year: 2026
+    title: "Backstage AI, Frontline Consequences: Training Provenance and Acceptance of Human-Delivered Services"
+    authors: Liu, X., Goyeneche, D., Haratbar, H. R., Pontes, N., & Popkowski Leszczyc, P. T. L.
+    event: Paper presented at the 16th CAPS Annual Research Symposium, Melbourne, Australia
+  - year: 2025
+    title: "When Less Is Not More: Why Polite Communication Outperforms Minimal Interaction in Embarrassing Service Encounters"
+    authors: Liu, X., Pontes, N., & Popkowski Leszczyc, P. T. L.
+    event: Poster presented at the Association for Consumer Research Annual Conference, Washington, DC, USA
+  - year: 2025
+    title: "When Less Is Not More: Why Polite Communication Outperforms Minimal Interaction in Embarrassing Service Encounters"
+    authors: Liu, X., Pontes, N., & Popkowski Leszczyc, P. T. L.
+    event: Paper presented at the ANZMAC Annual Conference, Sydney, Australia
+  - year: 2025
+    title: "From Solo to Collective: How Group Visual Cues Activate Anticipated Effervescence in Volunteer Recruitment"
+    authors: Liu, X., Chen, D., Song, X., & Yu, X.
+    event: Paper presented at the ANZMAC Doctoral Colloquium, Sydney, Australia
+  - year: 2024
+    title: The Impact of Human vs. Robot Fundraisers on Donation Likelihood
+    authors: Liu, X., Pontes, N., & Popkowski Leszczyc, P. T. L.
+    event: Paper presented at the ANZMAC Doctoral Colloquium, Hobart, Australia
+  - year: 2024
+    title: "‘I’ Value the Future, but ‘We’ Value the Past: The Impact of Self-Construal on Nostalgia Versus Forestalgia Narrative Ads"
+    authors: Wu, M., Shou, Z., Su, S. J., & Liu, X.
+    event: Paper presented at the ANZMAC Annual Conference, Hobart, Australia
+  - year: 2023
+    title: The influence of service providers’ politeness versus directness in embarrassing service encounters
+    authors: Liu, X., Pontes, N., & Popkowski Leszczyc, P. T. L.
+    event: Paper presented at the ANZMAC Doctoral Colloquium, Otago, New Zealand
 
 teaching:
   overview: >-
-    Teaching across undergraduate and postgraduate digital marketing, market and consumer research,
-    business analytics, and business research strategy. I connect research-informed marketing education
-    with applied digital skills, analytics decision frameworks, experimentation, inclusive learning design,
-    and industry-engaged assessment.
+    I teach digital marketing, market and consumer research, business analytics, business research
+    strategy, and analytics strategy at undergraduate and postgraduate levels, integrating applied
+    digital skills, analytics decision frameworks, experimentation, AI-enabled smart-service design,
+    inclusive learning, and industry-engaged assessment.
   roles:
     - course: MKTG3506 Digital Marketing and Social Media
       level: Undergraduate
       period: S1 2026
-      detail: Delivered tutorials for approximately 60 students across two groups, covering digital strategy, social media, influencer marketing, SEO audit, customer experience, and campaign development.
+      detail: Delivered tutorials for approximately 60 students across two groups, covering digital marketing strategy, social media marketing, influencer marketing, content strategy, SEO audit, digital customer experience, and campaign development.
       metric: Overall tutor rating 4.62/5
     - course: MKTG7510 Market and Consumer Research
       level: Postgraduate
       period: S1 2025 and S1 2026
-      detail: Supported research design, attitudinal measurement, segmentation, SPSS and Qualtrics, and translation of data into applied insight; contributed to an industry-partnered, inclusive assessment redesign in 2026.
+      detail: Delivered tutorials across two groups in S1 2025 and five groups in S1 2026, supporting research design, attitudinal measurement, segmentation, SPSS and Qualtrics, and translation of data into applied insight. Supported the 2026 assessment redesign around an industry-partnered applied research project, incorporating accessibility, inclusive design principles, and local and Aboriginal and Torres Strait Islander cultural contexts.
       metric: S1 2026 overall tutor rating 4.78/5
     - course: BSAN2204 Methods of Business Analytics
       level: Undergraduate
       period: S1 2026
-      detail: Delivered tutorials for approximately 120 students across four groups, developing R programming, data manipulation, exploration, predictive modelling, and code optimisation capability.
+      detail: Delivered tutorials for approximately 120 students across four groups, developing capability in R programming, data manipulation and exploration, predictive modelling, and code optimisation.
       metric: Overall tutor rating 4.38/5
+    - course: BSAN3210 Technology of Business Analytics
+      level: Undergraduate · Facilitator
+      period: S2 2026
+      detail: Supporting student learning through consultation and responses to course-related queries, and facilitating selected discussion activities. The course focuses on R programming, business analytics technologies, and decision-support tools.
     - course: RBUS3900 Business Research Strategy
       level: Undergraduate
       period: S2 2026
-      detail: Current teaching in business research strategy, research design, and evidence-based decision making.
+      detail: Teaching business research strategy, research design, and evidence-based decision making.
     - course: BSAN4201 Business Analytics Strategy
-      level: Undergraduate · Co-Lecturer
+      level: Undergraduate · Facilitator
       period: S2 2026
-      detail: Co-teaching a 64-student course; leading the 3-hour workshop across 5–6 weeks, supporting projects and assessments, and teaching data-to-decisions, experimentation, AI/data monetisation, and AI-enabled smart-service design.
-  development: HEA@UQ Program — Associate Fellowship (AFHEA) application in preparation, aligned with PSF 2023 Descriptor 1.
+      detail: Facilitating approximately 1.5 hours of each 3-hour workshop for a 64-student course across 5–6 teaching weeks, serving as the first point of contact for student project queries and consultations, and contributing to assessment preparation and marking. Content spans analytics decision frameworks (data-to-decisions, experimentation, and AI/data monetisation) and project-based design of AI-enabled smart services.
+  earlier:
+    - course: Online Tutor
+      level: Private tutoring for La Trobe University students
+      period: "2020"
+      detail: Tutored students enrolled in BUS3DIG Digital Business and ECO3CCE Climate Change Economics and Policy during the COVID-19 transition.
+    - course: Teaching Assistant
+      level: Shanghai International Studies University
+      period: "2019"
+      detail: Supported Introduction to Management and International Marketing; developed supplementary teaching materials, managed grading, and facilitated office-hour support.
+  development: HEA@UQ Program participant, The University of Queensland (2026).
 
 service_tools:
   service:
     - title: EQUIS Accreditation Student Lead
       period: 2023–2024
-      detail: Authored UQ Business School’s official EQUIS Student Report and coordinated student and faculty stakeholder input.
+      detail: Co-authored UQ Business School’s official EQUIS Student Report and coordinated student and faculty stakeholder input, contributing to a successful accreditation outcome.
+    - title: HDR Research-Training Resource Guide
+      period: "2024"
+      detail: Compiled a research-methods training guide for HDR students at UQ Business School at the HDR Coordinator’s request.
     - title: Ad Hoc Reviewer
       period: 2023–Present
       detail: "Journal of Experimental Psychology: Applied; Psychology & Marketing; Information Economics and Policy; Bulletin of Economic Research. ANZMAC Annual Conference reviewer, 2023, 2024, 2026."
     - title: Research co-supervision
       period: 2024–Present
-      detail: Co-supervising undergraduate and MPhil research in AI sustainability disclosure and explainable human–AI collaboration.
+      detail: Co-supervising an MPhil candidate with Associate Professor Jun Wu, contributing to systematic review design, conceptual development, and manuscript preparation in explainable human–AI collaboration.
+  industry:
+    - title: Industry-partnered research collaboration
+      period: 2026–Present
+      detail: Partnering with NewLand Property Group Australia and Zhuozheng Holdings Group to embed real client briefs in MKTG7510 assessment projects and develop applied insights with industry stakeholders.
+    - title: Panellist and workshop facilitator, Alliance for Social Impact 2026 International Conference
+      period: Nov 2026
+      detail: "Panel contributor to the special session “From Purpose to Impact: Building a Shared Research Agenda with Australia’s Social Purpose Sector”, and facilitator for the applied workshop “AI for Social Good: Practical AI and ChatGPT Workshop for Social Enterprises and Non-Profits”."
+    - title: Strategic advisor, sustainable transportation startup
+      period: 2025–Present
+      detail: Providing strategic marketing and business plan consulting for an electric concrete truck startup, with a focus on market positioning and commercial scale-up.
   tools:
     - name: LitRelevanceAI
       url: https://github.com/Xiaotian-Liu-MKT/LitRelevanceAI
@@ -134,19 +328,45 @@ cv_summary:
     - degree: PhD Candidate (Marketing)
       institution: The University of Queensland
       period: 2022–Present
-      detail: "Dissertation by publication — Mitigating Embarrassment and Motivating Guilt: Consumer Emotion Management in the Age of AI."
+      detail: "Thesis examination passed; degree conferral expected by the end of 2026. Dissertation by publication — Mitigating Embarrassment and Motivating Guilt: Self-Conscious Emotion Management in Service Interactions."
     - degree: Marketing Models (PhD Level)
       institution: The Ohio State University
-      period: 2022
+      period: "2023"
       detail: Supervised by Professor Greg Allenby.
     - degree: Bachelor of Business Management (Honours)
       institution: The University of Queensland
-      period: 2021
+      period: "2021"
       detail: First Class Honours; GPA 7.0/7.0; Dean’s Commendation for Academic Excellence.
+    - degree: Bachelor of Business (Marketing)
+      institution: La Trobe University
+      period: "2020"
+      detail: WAM 87/100; Provost Commendation Award.
+  training:
+    - title: NTU–Sheth A-PRIME Consortium
+      period: "2026"
+      detail: Invitation-only Asia-Pacific Research Initiative for Marketing Early-Career Scholars, Nanyang Business School, Singapore; school nomination.
+    - title: HIT Big Data and Business Analytics Summer School
+      period: "2026"
+      detail: 12th international summer school, Harbin Institute of Technology, Harbin, China.
+  funding:
+    - title: UQ BEL Connect Grant Scheme 2027
+      period: 2026–2027
+      detail: "“Place Embedded Sustainability and Nature Based Destination Choice.” AUD 19,636 awarded; lead CI Professor Peter Popkowski Leszczyc; industry partner NewLand Property Group Australia. Contributed to project and research design."
+    - title: University of Queensland Research Training Stipend
+      period: 2022–2026
+      detail: Doctoral scholarship.
+    - title: Full Scholarship, AI for Business Summer School
+      period: "2025"
+      detail: University of Science and Technology of China.
+    - title: Honours and commendations
+      period: 2019–2021
+      detail: Dean’s Commendation for Academic Excellence, The University of Queensland (2021); UQ Business School Honours Tuition Fee Reduction Scholarship (2021); Provost’s Commendation, La Trobe University (2019, 2020).
   capabilities:
     - label: Analysis and modelling
       value: R, Python, SPSS, and SAS
     - label: Survey research
       value: Qualtrics
+    - label: Computational and AI-assisted research
+      value: LLM-based experimental prototyping, literature-screening workflows, and research automation
     - label: Languages
       value: Mandarin Chinese and Shanghainese/Wu Chinese (native); English (professional proficiency)

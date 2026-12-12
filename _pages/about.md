@@ -15,6 +15,7 @@ classes: wide profile-page
     <h1>{{ site_profile.profile.name }}</h1>
     <p class="profile-role">{{ site_profile.profile.role }} · {{ site_profile.profile.location }}</p>
     <ul class="profile-links">
+      <li><a href="mailto:{{ site_profile.profile.email }}">Email</a></li>
       <li><a href="{{ site_profile.profile.scholar }}">Google Scholar</a></li>
       <li><a href="{{ site_profile.profile.orcid }}">ORCID</a></li>
       <li><a href="{{ site_profile.profile.linkedin }}">LinkedIn</a></li>
@@ -38,16 +39,17 @@ classes: wide profile-page
       <h2>Selected publications</h2>
     </div>
     <div class="profile-grid">
-      {% for publication in site_profile.featured_publications %}
+      {% for publication in site_profile.featured_publications limit:6 %}
       <article class="profile-card">
         <p class="profile-publication-venue"><em>{{ publication.journal }}</em>{% if publication.citation %}<span>{{ publication.citation }}</span>{% endif %}</p>
         <h3>{% if publication.doi %}<a href="{{ publication.doi }}">{{ publication.title }}</a>{% else %}{{ publication.title }}{% endif %}</h3>
         <p>{{ publication.authors }}</p>
+        {% if publication.note %}<p>{{ publication.note }}</p>{% endif %}
         {% if publication.ranking %}<span class="profile-publication-rank">{{ publication.ranking }}</span>{% endif %}
       </article>
       {% endfor %}
     </div>
-    <p><a class="profile-button" href="{{ site.baseurl }}/publications/">View research record</a></p>
+    <p><a class="profile-button" href="{{ site.baseurl }}/publications/">Full research record</a></p>
   </section>
 
   <section class="profile-section">
@@ -56,7 +58,7 @@ classes: wide profile-page
       <h2>Current research pipeline</h2>
     </div>
     <ul class="profile-pipeline">
-      {% for paper in site_profile.pipeline limit:5 %}
+      {% for paper in site_profile.revise_resubmit limit:5 %}
       <li>
         <h3>{{ paper.title }}</h3>
         <p>{{ paper.authors }}</p>
@@ -67,6 +69,7 @@ classes: wide profile-page
       </li>
       {% endfor %}
     </ul>
+    <p><a class="profile-button" href="{{ site.baseurl }}/publications/">All manuscripts and working papers</a></p>
   </section>
 
   <section class="profile-section profile-two-column">
@@ -83,7 +86,7 @@ classes: wide profile-page
         <p class="profile-section-kicker">05</p>
         <h2>Service &amp; tools</h2>
       </div>
-      <p>Academic service, research co-supervision, and open research tools support my research and teaching practice.</p>
+      <p>Academic service, research co-supervision, industry engagement, and open research tools support my research and teaching practice.</p>
       <p><a class="profile-button" href="{{ site.baseurl }}/service/">Service &amp; tools</a></p>
     </div>
   </section>

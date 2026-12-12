@@ -9,6 +9,7 @@
       <li><a href="mailto:{{ site_profile.profile.email }}">Email</a></li>
       <li><a href="{{ site_profile.profile.scholar }}">Google Scholar</a></li>
       <li><a href="{{ site_profile.profile.orcid }}">ORCID</a></li>
+      <li><a href="{{ site_profile.profile.linkedin }}">LinkedIn</a></li>
       <li><a href="{{ site_profile.profile.github }}">GitHub</a></li>
     </ul>
   </header>
@@ -40,6 +41,38 @@
 
   <section class="profile-section">
     <div class="profile-section-heading">
+      <p class="profile-section-kicker">Funding</p>
+      <h2>Grants, scholarships &amp; awards</h2>
+    </div>
+    <ul class="profile-detail-list">
+      {% for item in site_profile.cv_summary.funding %}
+      <li>
+        <h3>{{ item.title }}</h3>
+        <p class="profile-item-meta">{{ item.period }}</p>
+        <p class="profile-item-summary">{{ item.detail }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="profile-section">
+    <div class="profile-section-heading">
+      <p class="profile-section-kicker">Training</p>
+      <h2>Selected research training</h2>
+    </div>
+    <ul class="profile-detail-list">
+      {% for item in site_profile.cv_summary.training %}
+      <li>
+        <h3>{{ item.title }}</h3>
+        <p class="profile-item-meta">{{ item.period }}</p>
+        <p class="profile-item-summary">{{ item.detail }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="profile-section">
+    <div class="profile-section-heading">
       <p class="profile-section-kicker">Capabilities</p>
       <h2>Digital &amp; research software</h2>
     </div>
@@ -55,7 +88,7 @@
       <p class="profile-section-kicker">Download</p>
       <h2>Full academic CV</h2>
     </div>
-    <p>The PDF CV contains the complete publication record, conference activity, teaching, grants, industry engagement, and referees.</p>
+    <p>The PDF CV contains the complete record: publications, conference activity, teaching, grants, industry engagement, and referees. The <a href="{{ site.baseurl }}/publications/" style="color:#fff">publications page</a> lists the research record in full.</p>
     <a class="profile-button profile-button--primary" href="{{ site.baseurl }}/files/Xiaotian_Liu_CV.pdf">Download current CV (PDF)</a>
   </section>
 </div>

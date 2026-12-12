@@ -13,7 +13,7 @@ classes: wide profile-page
   <header class="profile-cv-header">
     <p class="profile-eyebrow">Academic contribution</p>
     <h1>Service &amp; research tools</h1>
-    <p class="profile-lead">Service, co-supervision, and transparent research tooling complement my research and teaching practice.</p>
+    <p class="profile-lead">Service, co-supervision, industry engagement, and transparent research tooling complement my research and teaching practice.</p>
   </header>
 
   <section class="profile-section profile-two-column">
@@ -46,5 +46,21 @@ classes: wide profile-page
         {% endfor %}
       </ul>
     </div>
+  </section>
+
+  <section class="profile-section">
+    <div class="profile-section-heading">
+      <p class="profile-section-kicker">Industry</p>
+      <h2>Industry engagement</h2>
+    </div>
+    <ul class="profile-detail-list">
+      {% for item in site_profile.service_tools.industry %}
+      <li>
+        <h3>{{ item.title }}</h3>
+        <p class="profile-item-meta">{{ item.period }}</p>
+        <p class="profile-item-summary">{{ item.detail }}</p>
+      </li>
+      {% endfor %}
+    </ul>
   </section>
 </div>

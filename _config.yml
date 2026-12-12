@@ -167,6 +167,18 @@ exclude:
   - README
   - tmp
   - vendor
+  - AGENTS.md
+  - CONTRIBUTING.md
+  - README.md
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - docker-compose.yaml
+  - _config.docker.yml
+  - package-lock.json
 keep_files:
   - .git
   - .svn

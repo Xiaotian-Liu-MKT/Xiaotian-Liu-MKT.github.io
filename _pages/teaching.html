@@ -18,7 +18,7 @@ classes: wide profile-page
 
   <section class="profile-section">
     <div class="profile-section-heading">
-      <p class="profile-section-kicker">Current record</p>
+      <p class="profile-section-kicker">2025–2026</p>
       <h2>University of Queensland Business School</h2>
     </div>
     <ul class="profile-detail-list">
@@ -28,6 +28,22 @@ classes: wide profile-page
         <p class="profile-item-meta">{{ role.level }} · {{ role.period }}</p>
         <p class="profile-item-summary">{{ role.detail }}</p>
         {% if role.metric %}<p class="teaching-rating">{{ role.metric }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="profile-section">
+    <div class="profile-section-heading">
+      <p class="profile-section-kicker">Earlier roles</p>
+      <h2>Earlier teaching</h2>
+    </div>
+    <ul class="profile-detail-list">
+      {% for role in site_profile.teaching.earlier %}
+      <li class="teaching-record">
+        <h3>{{ role.course }}</h3>
+        <p class="profile-item-meta">{{ role.level }} · {{ role.period }}</p>
+        <p class="profile-item-summary">{{ role.detail }}</p>
       </li>
       {% endfor %}
     </ul>
