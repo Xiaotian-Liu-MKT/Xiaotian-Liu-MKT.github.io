@@ -47,7 +47,7 @@ research_map:
     x: 225
     y: 100
   - title: "When Algorithmic Incentives Backfire: Platform Incentive Task Mode and Customer-Directed Service Sabotage"
-    venue: Information Systems Research
+    venue: Information Systems Journal
     status: "under review (1st round)"
     x: 210
     y: 182
@@ -166,8 +166,8 @@ under_review:
   - title: "When Algorithmic Incentives Backfire: Platform Incentive Task Mode and Customer-Directed Service Sabotage"
     authors: Zheng, Y.-H., Hou, Y., Lin, L.-Z., Zhang, Y.-Z., Song, X., & Liu, X.
     status: under review (1st round)
-    venue: Information Systems Research
-    ranking: ABS 4*; ABDC A*
+    venue: Information Systems Journal
+    ranking: ABS 4; ABDC A*
 working_papers:
   - title: "When Less Is Not More: Why Polite Communication Outperforms Minimal Interaction in Embarrassing Service Encounters"
     authors: Liu, X., Pontes, N., & Popkowski Leszczyc, P. T. L.
