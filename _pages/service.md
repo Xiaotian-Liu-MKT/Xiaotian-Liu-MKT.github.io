@@ -4,10 +4,11 @@ title: ""
 permalink: /service/
 author_profile: false
 classes: wide profile-page
+profile_styles: true
+seo_title: "Service & Tools"
 ---
 
 {% assign site_profile = site.data.site_profile %}
-{% include site-profile-styles.html %}
 
 <div class="xl">
   <header class="xl-head">

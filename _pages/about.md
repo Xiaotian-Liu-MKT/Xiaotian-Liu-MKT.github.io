@@ -4,10 +4,10 @@ title: ""
 layout: single
 author_profile: false
 classes: wide profile-page
+profile_styles: true
 ---
 
 {% assign site_profile = site.data.site_profile %}
-{% include site-profile-styles.html %}
 
 <div class="xl">
   <header class="xl-cover">

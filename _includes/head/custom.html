@@ -9,12 +9,24 @@
 <link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-192x192.png" sizes="192x192"/>
 <link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
 <link rel="icon" href="/images/favicon.ico"/>
+<meta name="color-scheme" content="light dark"/>
 <meta name="theme-color" content="#ffffff"/>
+<!-- Apply the stored or system theme before first paint; assets/js/_main.js keeps it in sync afterwards -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    var theme;
+    try { theme = localStorage.getItem("theme"); } catch (e) {}
+    if (!theme) {
+      theme = root.getAttribute("data-theme") ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    }
+    if (theme === "dark") { root.setAttribute("data-theme", "dark"); } else { root.removeAttribute("data-theme"); }
+    document.querySelector('meta[name="color-scheme"]').content = theme === "dark" ? "dark" : "light";
+    document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#474747" : "#ffffff";
+  })();
+</script>
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
-
-
-<!-- Support for MatJax -->
-<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+{% if page.profile_styles %}{% include site-profile-styles.html %}{% endif %}
 
 <!-- end custom head snippets -->

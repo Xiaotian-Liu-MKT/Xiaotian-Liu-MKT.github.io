@@ -23,6 +23,10 @@ $(document).ready(function () {
       $("html").removeAttr("data-theme");
       $("#theme-icon").removeClass("fa-moon").addClass("fa-sun");
     }
+    const is_dark = $("html").attr("data-theme") === "dark";
+    $("#theme-toggle button").attr("aria-pressed", is_dark ? "true" : "false");
+    $('meta[name="color-scheme"]').attr("content", is_dark ? "dark" : "light");
+    $('meta[name="theme-color"]').attr("content", is_dark ? "#474747" : "#ffffff");
   };
 
   setTheme();
