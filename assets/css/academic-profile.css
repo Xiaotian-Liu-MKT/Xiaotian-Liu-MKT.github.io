@@ -174,7 +174,8 @@ html[data-theme="dark"] .xl-venn__no { color: #14101c; }
   .xl-caps { grid-template-columns: 1fr; }
   .masthead__inner-wrap { padding-left: .75rem; padding-right: .75rem; }
   .greedy-nav a { align-items: center; display: flex; min-height: 44px; }
-  .greedy-nav button { height: 44px; min-width: 44px; }
+  .greedy-nav > button { height: 44px; min-width: 44px; }
+  .greedy-nav .visible-links #theme-toggle button { margin-left: 0; min-height: 44px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

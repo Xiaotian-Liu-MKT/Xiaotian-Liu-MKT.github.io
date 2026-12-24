@@ -207,6 +207,11 @@
     }
   }
 
+  /* Keep the links clear of the absolutely positioned menu button */
+  > button:not(.hidden) ~ .visible-links {
+    max-width: calc(100% - 48px);
+  }
+
   .visible-links {
     display: table;
 
