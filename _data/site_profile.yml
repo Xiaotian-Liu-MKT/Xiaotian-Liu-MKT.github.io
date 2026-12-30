@@ -8,10 +8,10 @@ profile:
   linkedin: https://www.linkedin.com/in/xiaotian-liu-806379187/
   github: https://github.com/Xiaotian-Liu-MKT
   research_statement: >-
-    I study how AI and digital platforms shape consumer judgement and behaviour, particularly in
-    service, prosocial, and sustainable consumption settings. I work across quantitative marketing
-    and consumer behaviour, combining behavioural experiments on AI-mediated services and giving
-    with quantitative models of bidding, pricing, and valuation on digital platforms.
+    I am a consumer behaviour researcher. I study how AI and digital platforms shape consumer
+    judgement and behaviour, particularly in service, prosocial, and sustainable consumption
+    settings. Behavioural experiments are my main method, complemented by quantitative modelling
+    of bidding and price formation on digital platforms.
   methods: Behavioural experiments, online and field studies, platform and secondary data analysis, predictive modelling, choice modelling, Bayesian modelling, and biometric measurement.
   doctoral_status: All requirements for the degree completed (December 2026); awaiting formal conferral.
 
@@ -67,11 +67,6 @@ research_map:
     status: "2026"
     doi: https://doi.org/10.1108/EJM-03-2026-0215
     x: 195
-    y: 315
-  - title: "Borrowed Premiums in Comparable-Sales Valuation: Evidence from Digital Collectibles"
-    venue: Journal of the Academy of Marketing Science
-    status: "under review (1st round)"
-    x: 225
     y: 315
 
 featured_publications:
@@ -157,12 +152,6 @@ revise_resubmit:
     ranking: ABS 3; ABDC A
     note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
 under_review:
-  - title: "Borrowed Premiums in Comparable-Sales Valuation: Evidence from Digital Collectibles"
-    authors: Chen, D., Liu, X., Popkowski Leszczyc, P. T. L., & Wang, Z.
-    status: under review (1st round)
-    venue: Journal of the Academy of Marketing Science
-    ranking: ABS 4*; ABDC A*
-    note: Authors listed alphabetically; all authors contributed equally. Corresponding author.
   - title: "When Algorithmic Incentives Backfire: Platform Incentive Task Mode and Customer-Directed Service Sabotage"
     authors: Zheng, Y.-H., Hou, Y., Lin, L.-Z., Zhang, Y.-Z., Song, X., & Liu, X.
     status: under review (1st round)
